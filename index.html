@@ -1,0 +1,2118 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu Produto Pronto com IA - Materiais Offline</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0b0f;
+    }
+    .custom-gradient {
+      background: radial-gradient(circle at top, rgba(99, 102, 241, 0.15) 0%, transparent 60%);
+    }
+  </style>
+</head>
+<body class="text-zinc-200 min-h-screen relative overflow-x-hidden">
+
+  <!-- Background decorative element -->
+  <div class="absolute top-0 left-0 right-0 h-[600px] custom-gradient pointer-events-none z-0"></div>
+
+  <!-- Main Container -->
+  <div class="max-w-4xl mx-auto px-4 py-12 relative z-10">
+    
+    <!-- Header -->
+    <header class="text-center mb-16">
+      <div class="inline-flex items-center gap-2 rounded-full bg-indigo-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-indigo-400 ring-1 ring-indigo-500/20 mb-6">
+        <span class="h-2 w-2 rounded-full bg-indigo-400 animate-pulse"></span>
+        Imersão Leandro Ladeira
+      </div>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-zinc-100 via-indigo-200 to-indigo-400 tracking-tight mb-4">
+        Seu Produto Pronto com IA
+      </h1>
+      <p class="text-zinc-400 max-w-lg mx-auto text-base md:text-lg font-normal">
+        Portal de Materiais Offline e links organizados para estudo e execução prática.
+      </p>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <div class="flex p-1 bg-zinc-900/60 backdrop-blur-md rounded-xl border border-zinc-800/80 mb-10 max-w-md mx-auto">
+      <button onclick="switchTab(1)" id="tab-1" class="flex-1 py-3 text-sm font-semibold rounded-lg transition duration-200 bg-indigo-600 text-white shadow-md">
+        Dia 1
+      </button>
+      <button onclick="switchTab(2)" id="tab-2" class="flex-1 py-3 text-sm font-semibold rounded-lg transition duration-200 text-zinc-400 hover:text-zinc-200">
+        Dia 2
+      </button>
+      <button onclick="switchTab(3)" id="tab-3" class="flex-1 py-3 text-sm font-semibold rounded-lg transition duration-200 text-zinc-400 hover:text-zinc-200">
+        Dia 3
+      </button>
+    </div>
+
+    <!-- Day Sections -->
+    <div id="day-section-1" class="space-y-4">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-bold text-zinc-100">Materiais do Dia 01</h2>
+        <span class="text-xs text-zinc-500 font-medium">23 itens</span>
+      </div>
+      
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i0')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              01 PDF | Plano Inicial
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i0" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i0" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/01 PDF _ Plano Inicial.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i1')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-purple-500/10 text-purple-400 border-purple-500/20">
+              Aula / Vídeo
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              02Aula | Professora Luciana Helena Galvão
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i1" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i1" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://www.youtube.com/watch?v=3XoOOP-LBss&t=5s" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>YouTube</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i2')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-sky-500/10 text-sky-400 border-sky-500/20">
+              Documento
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              03Doc | Os 7 Passos do Perpétuo
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i2" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i2" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://docs.google.com/document/d/1fxnSE9AfZ3pbv8oSELFLCwdpVL168jpNxi4Nqg3smzc/edit?tab=t.0" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Doc</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i3')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              04PDF | Produto
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i3" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i3" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/04PDF _ Produto.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i4')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              05PDF | Funil de Vendas
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i4" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i4" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/05PDF _ Funil de Vendas.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i5')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              06PDF | Claude
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i5" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i5" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/06PDF _ Claude.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i6')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              07Site | Claude
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i6" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i6" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://claude.ai/login" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i7')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              08Skill | Ideias de Produtos
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i7" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i7" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/08Skill _ Ideias de Produtos.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i8')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              09Skill | Concepção de Produto
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i8" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i8" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/09Skill _ Concepção de Produto.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i9')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-emerald-500/10 text-emerald-400 border-emerald-500/20">
+              Planilha
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              10Planilha | Projeção Financeira
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i9" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i9" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://docs.google.com/spreadsheets/u/1/d/17t2FlDI31JqfU1XTo7fq18Bz4_u4-yGi/copy" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Planilha</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i10')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              11PDF | CPA mentorados do Fluxo 01
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i10" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i10" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/11PDF _ CPA mentorados do Fluxo 01.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i11')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              12PDF | CPA mentorados do Fluxo 02
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i11" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i11" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/12PDF _ CPA mentorados do Fluxo 02.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i12')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              13PDF | CPA
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i12" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i12" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/13PDF _ CPA.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i13')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              14PDF | Anúncios
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i13" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i13" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/14PDF _ Anúncios.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i14')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              15Skill | Problema solução
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i14" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i14" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/15Skill _ Problema solução.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i15')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              16Skill | Criativo Surreal
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i15" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i15" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/16Skill _ Criativo Surreal.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i16')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              17Skill | UGC Rotina Real
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i16" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i16" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/17Skill _ UGC Rotina Real.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i17')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              18Site | Chat GPT
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i17" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i17" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://chatgpt.com/" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i18')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              19Site | Magnific
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i18" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i18" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://www.magnific.com/br" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i19')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              20Skill | Mandala de Anúncios
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i19" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i19" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/20Skill _ Mandala de Anúncios.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i20')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              21Skill | Carrossel Editorial
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i20" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i20" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/21Skill _ Carrossel Editorial.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i21')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              22Skill | Carrossel Curiosidade
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i21" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i21" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/22Skill _ Carrossel Curiosidade.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d1-i22')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              23PDF | Dever de Casa - Dia 1
+            </h3>
+          </div>
+          <svg id="icon-card-d1-i22" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d1-i22" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 01/23PDF _ Dever de Casa - Dia 1.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    </div>
+
+    <div id="day-section-2" class="space-y-4 hidden">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-bold text-zinc-100">Materiais do Dia 02</h2>
+        <span class="text-xs text-zinc-500 font-medium">22 itens</span>
+      </div>
+      
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i0')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              01PDF | Página de Vendas
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i0" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i0" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/01PDF _ Página de Vendas.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i1')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              02Skill | Página de Vendas
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i1" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i1" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/02Skill _ Página de Vendas.zip" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i2')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              03Site | Lovable
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i2" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i2" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://www.google.com/aclk?sa=L&pf=1&ai=DChsSEwicm4j-wLSVAxU8KEQIHXRWGK0YACICCAEQARoCZHo&co=1&ase=2&gclid=CjwKCAjwmJjSBhB-EiwAkZgxi7CfzxepA2IVMJvnkUk0PGv87uOsK-xZO9XWRQBqkBRUxw3N2KDh-xoCG9AQAvD_BwE&cid=CAASWuRoTwG9Se888IMtiu5RqMhh1YQDLf_656cBCj2yPILZ4fSz9srLwKjZozwmF1Tgm43f11_qw0AOJz_LztbFsmkiF5F43LHYsXZdQNItq9sHyDItPkDKHClSaA&cce=2&category=acrcp_v1_32&sig=AOD64_2MKIBcoC1n_9EXoHHIla1n_3mcsQ&q&nis=4&adurl=https://lovable.dev/?utm_device%3Dc%26utm_source%3Dgoogle%26utm_medium%3Dpaid_search_branded%26utm_campaign%3Dgoogle-br-b2c-prospecting-evergreen-subscription-XB%2B-%2BSearch%2B-%2BLovable%2B-%2BCORE%26campaignid%3D23350529747%26gad_source%3D1%26gad_campaignid%3D23350529747%26gbraid%3D0AAAAA-iIxGc97Ihf5JRDokrgeNj6CxfMx%26gclid%3DCjwKCAjwmJjSBhB-EiwAkZgxi7CfzxepA2IVMJvnkUk0PGv87uOsK-xZO9XWRQBqkBRUxw3N2KDh-xoCG9AQAvD_BwE&ved=2ahUKEwiR_v39wLSVAxX-IbkGHRlUE2MQ0Qx6BAgNEAE" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i3')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              04Site | Template de Página 01 - Audiovisual
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i3" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i3" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://lovable.dev/projects/6368bf54-fda4-45e1-abf0-5801abd5219a?magic_link=mc_66cfce70-5098-46cd-bf78-7080b96b32d0" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i4')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              05Site | Template de Página 02 - Skin Care
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i4" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i4" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://lovable.dev/projects/8a1b75d3-ec62-4787-8656-5839a9196192?magic_link=mc_30620499-c7ba-48a4-8068-9fe2755f3d11" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i5')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              06Site | Template de Página 03 - Marmitas
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i5" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i5" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://lovable.dev/projects/9feb1f4a-07b6-440c-9259-60ae344eef9d?magic_link=mc_1535c8e5-6829-468a-9c00-b5091974ae50" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i6')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              07Site | Template de Página 04 - Café
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i6" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i6" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://lovable.dev/projects/201323a6-a31b-4fba-b13d-1247ce5e0d33?magic_link=mc_f6c1b5aa-6e50-459b-a9ac-98626d0372aa" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i7')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-cyan-500/10 text-cyan-400 border-cyan-500/20">
+              Prompt
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              08Prompt | Adequação de Template de página
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i7" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i7" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i8')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-cyan-500/10 text-cyan-400 border-cyan-500/20">
+              Prompt
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              Prompt
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i8" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i8" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i9')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              09PDF | Vídeo de Vendas VSL
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i9" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i9" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/09PDF _ Vídeo de Vendas VSL.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i10')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              10PDF | Quebra de Objeções
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i10" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i10" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/10PDF _ Quebra de Objeções.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i11')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              11Skill | Objeções
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i11" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i11" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/11Skill _ Objeções.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i12')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              12PDF | Apresentação do Fluxo
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i12" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i12" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/12PDF _ Apresentação do Fluxo.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i13')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              13PDF | Depoimentos Fluxo
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i13" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i13" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/13PDF _ Depoimentos Fluxo.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i14')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              14PDF | Criação de Personagem
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i14" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i14" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/14PDF _ Criação de Personagem.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i15')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              15Skill | Criação de Personagem
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i15" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i15" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/15Skill _ Criação de Personagem.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i16')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              16Site | Heygen
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i16" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i16" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://www.heygen.com/att/sem?utm_source=semb&utm_campaign=23886142469&gad_source=1&gad_campaignid=23886142469&gbraid=0AAAAABiJW6Y5md5L4z65Fq0-TVKasgN9u&gclid=CjwKCAjw8uTQBhAdEiwAVvtJyoc8jrJLLZYWybFaRLym_2fPazQ-ITNsJPsRjx85CqsUYZjqvcfYHRoCGYMQAvD_BwE" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i17')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              17Site | GPT
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i17" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i17" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://chatgpt.com/pt-BR/" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i18')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              18Site | Magnific
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i18" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i18" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://www.magnific.com/" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i19')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              19Site | Elevenlabs
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i19" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i19" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://elevenlabs.io/" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i20')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              20PDF | Dever de casa -Dia 2
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i20" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i20" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 02/20PDF _ Dever de casa -Dia 2.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d2-i21')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              21Site | Hacks de Sucesso
+            </h3>
+          </div>
+          <svg id="icon-card-d2-i21" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d2-i21" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://exemplos-que-inspiram.vercel.app/" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    </div>
+
+    <div id="day-section-3" class="space-y-4 hidden">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-bold text-zinc-100">Materiais do Dia 03</h2>
+        <span class="text-xs text-zinc-500 font-medium">9 itens</span>
+      </div>
+      
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i0')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              01Skill | Texto de material didático e Saas (aplicativo)
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i0" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i0" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 03/01Skill _ Texto de material didático e Saas (aplicativo).md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i1')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              02Skill | Imagem do Material didático e design do Saas (aplicativo)
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i1" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i1" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 03/02Skill _ Imagem do Material didático e design do Saas (aplicativo).md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i2')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              03PDF | Integrar com a hotmart
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i2" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i2" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 03/03PDF _ Integrar com a hotmart.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i3')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              04PDF | Vendas e Método Spin
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i3" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i3" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 03/04PDF _ Vendas e Método Spin.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i4')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              05Skill | Método Spin
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i4" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i4" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 03/05Skill _ Método Spin.md" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i5')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              06PDF | Tutoriais de tráfego
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i5" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i5" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://bonus-2-setup-meta.vercel.app" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i6')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-blue-500/10 text-blue-400 border-blue-500/20">
+              Link
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              07Site | Instale o Claude
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i6" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i6" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="https://tutorial-instalar-claude.vercel.app/#sistema" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Link</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i7')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-amber-500/10 text-amber-400 border-amber-500/20">
+              Skill / IA
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              08Skill | Tráfego
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i7" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i7" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 03/08Skill _ Tráfego.zip" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>Skill</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <div class="bg-zinc-900/40 backdrop-blur-md border border-zinc-800 hover:border-zinc-700/80 rounded-xl overflow-hidden transition-all duration-300 hover:shadow-lg hover:shadow-black/20">
+        <!-- Card Header -->
+        <button onclick="toggleAccordion('card-d3-i8')" class="w-full flex items-center justify-between p-5 text-left transition duration-200 hover:bg-zinc-800/10">
+          <div class="flex items-center gap-3">
+            <span class="px-2.5 py-1 text-xs font-semibold rounded-md border bg-rose-500/10 text-rose-400 border-rose-500/20">
+              PDF
+            </span>
+            <h3 class="text-base font-semibold text-zinc-100 group-hover:text-white">
+              09PDF | Dever de casa - Dia 3
+            </h3>
+          </div>
+          <svg id="icon-card-d3-i8" class="w-5 h-5 text-zinc-500 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </button>
+        
+        <!-- Card Content -->
+        <div id="content-card-d3-i8" class="max-h-0 overflow-hidden transition-all duration-500 ease-in-out border-zinc-800">
+          <div class="p-5 bg-zinc-950/30 border-t border-zinc-800/50">
+            
+            
+            
+            
+            
+            <div class="mt-5 pt-4 border-t border-zinc-800/50 flex flex-wrap gap-3">
+              
+        <a href="Dia 03/09PDF _ Dever de casa - Dia 3.pdf" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-zinc-800 hover:bg-zinc-700 text-white border border-zinc-700">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+          <span>PDF</span>
+          <span class="ml-auto text-[10px] bg-zinc-700 text-zinc-300 px-2 py-0.5 rounded-full font-medium">Local</span>
+        </a>
+      
+        <a href="https://lovable.dev/projects/59866742-d472-43fd-9923-7619a74f82e3?utm_source=lovable-badge" target="_blank" class="inline-flex items-center w-full sm:w-auto px-5 py-3 rounded-lg text-sm font-medium transition duration-200 bg-indigo-600 hover:bg-indigo-500 text-white">
+          <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          <span>Edit with</span>
+          <span class="ml-auto text-[10px] bg-indigo-500/20 text-indigo-300 px-2 py-0.5 rounded-full font-medium">Abrir Web</span>
+        </a>
+      
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 border-t border-zinc-800/80 pt-8 text-center text-xs text-zinc-600">
+      <p>SPP com IA &copy; 2026. Materiais compilados e estruturados de forma offline.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    // Tab switching logic
+    function switchTab(dayNum) {
+      // Hide all sections
+      document.getElementById('day-section-1').classList.add('hidden');
+      document.getElementById('day-section-2').classList.add('hidden');
+      document.getElementById('day-section-3').classList.add('hidden');
+      
+      // Reset tab button styles
+      for(let i=1; i<=3; i++) {
+        const btn = document.getElementById('tab-' + i);
+        btn.className = "flex-1 py-3 text-sm font-semibold rounded-lg transition duration-200 text-zinc-400 hover:text-zinc-200";
+      }
+      
+      // Show selected section
+      document.getElementById('day-section-' + dayNum).classList.remove('hidden');
+      
+      // Set active tab button style
+      const activeBtn = document.getElementById('tab-' + dayNum);
+      activeBtn.className = "flex-1 py-3 text-sm font-semibold rounded-lg transition duration-200 bg-indigo-600 text-white shadow-md";
+    }
+
+    // Accordion toggle logic
+    function toggleAccordion(cardId) {
+      const content = document.getElementById('content-' + cardId);
+      const icon = document.getElementById('icon-' + cardId);
+      
+      if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+        content.style.maxHeight = '0px';
+        icon.classList.remove('rotate-180');
+      } else {
+        // Close other open accordions in the active day section to keep layout neat (optional)
+        // Here we just toggle the clicked one
+        content.style.maxHeight = content.scrollHeight + 'px';
+        icon.classList.add('rotate-180');
+      }
+    }
+  </script>
+</body>
+</html>
